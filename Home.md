@@ -8,4 +8,3 @@ If you are authoring or editing a card, we have written several short guides to 
 
 1. [Editorial Style Guide](Editorial-Style-Guide)
 2. [Markdown Style Guide](Markdown-Style-Guide)
-4. [Tutorials](Tutorial)
